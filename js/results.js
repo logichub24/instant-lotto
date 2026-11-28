@@ -1,16 +1,16 @@
 export const latestDraw = {
-  "round": 1251,
-  "date": "2026.11.21",
+  "round": 1252,
+  "date": "2026.11.28",
   "numbers": [
-    14,
-    18,
+    9,
     19,
-    29,
-    40,
-    45
+    23,
+    28,
+    33,
+    44
   ],
-  "bonus": 1,
-  "source": "https://www.dhlottery.co.kr/lt645/result?ltEpsd=1251"
+  "bonus": 43,
+  "source": "https://www.dhlottery.co.kr/lt645/result?ltEpsd=1252"
 };
 
 export function compareNumbers(numbers, draw = latestDraw) {
