@@ -236,5 +236,19 @@
     ],
     "bonus": 27,
     "source": "https://www.dhlottery.co.kr/lt645/result?ltEpsd=1255"
+  },
+  {
+    "round": 1256,
+    "date": "2026.12.26",
+    "numbers": [
+      9,
+      10,
+      15,
+      21,
+      23,
+      40
+    ],
+    "bonus": 28,
+    "source": "https://www.dhlottery.co.kr/lt645/result?ltEpsd=1256"
   }
 ]
